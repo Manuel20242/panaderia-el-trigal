@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Panadería El Trigal: pan artesanal horneado cada mañana en Guayaquil.">
+  <title>Panadería El Trigal | Inicio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;800&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <!-- ===== ENCABEZADO Y MENÚ FIJO ===== -->
+  <header class="header">
+    <nav class="nav container">
+      <a href="index.html" class="logo">🥖 El <span>Trigal</span></a>
+      <button class="nav-toggle" id="navToggle" aria-label="Abrir menú" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="index.html" class="active">Inicio</a></li>
+        <li><a href="productos.html">Productos</a></li>
+        <li><a href="nosotros.html">Nosotros</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+        <li><button class="theme-btn" id="themeBtn" aria-label="Cambiar tema">🌙</button></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ===== HERO ===== -->
+    <section class="hero">
+      <div class="container hero-content">
+        <div class="hero-text reveal">
+          <p class="tag">Desde 1998 · Guayaquil</p>
+          <h1>Pan recién horneado,<br><em>como en casa</em></h1>
+          <p>Cada mañana a las 5:00 encendemos el horno para que tu desayuno huela a pan de verdad: masa madre, ingredientes locales y mucho cariño.</p>
+          <div class="hero-buttons">
+            <a href="productos.html" class="btn">Ver productos</a>
+            <a href="contacto.html" class="btn btn-outline">Haz tu pedido</a>
+          </div>
+        </div>
+        <div class="hero-img reveal">
+          <div class="bread-circle">🍞</div>
+          <span class="float f1">🥐</span>
+          <span class="float f2">🧁</span>
+          <span class="float f3">🥨</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== SLIDESHOW (componente interactivo) ===== -->
+    <section class="section container">
+      <h2 class="section-title reveal">Especiales de la semana</h2>
+      <div class="slider reveal" id="slider">
+        <div class="slides">
+          <article class="slide" style="--bg: linear-gradient(135deg,#f6d365,#fda085)">
+            <span class="slide-emoji">🥐</span>
+            <div>
+              <h3>Croissant de mantequilla</h3>
+              <p>Hojaldre con 27 capas, crujiente por fuera y suave por dentro.</p>
+              <strong>$1.25</strong>
+            </div>
+          </article>
+          <article class="slide" style="--bg: linear-gradient(135deg,#c79081,#dfa579)">
+            <span class="slide-emoji">🍫</span>
+            <div>
+              <h3>Pan de chocolate</h3>
+              <p>Masa brioche rellena de cacao ecuatoriano fino de aroma.</p>
+              <strong>$1.50</strong>
+            </div>
+          </article>
+          <article class="slide" style="--bg: linear-gradient(135deg,#e6b980,#eacda3)">
+            <span class="slide-emoji">🧀</span>
+            <div>
+              <h3>Pan de yuca</h3>
+              <p>El clásico costeño, calientito y con queso fresco.</p>
+              <strong>$0.40</strong>
+            </div>
+          </article>
+          <article class="slide" style="--bg: linear-gradient(135deg,#ff9a9e,#fecfef)">
+            <span class="slide-emoji">🎂</span>
+            <div>
+              <h3>Torta tres leches</h3>
+              <p>Bizcocho esponjoso bañado en tres leches y merengue.</p>
+              <strong>$18.00</strong>
+            </div>
+          </article>
+        </div>
+        <button class="slider-btn prev" id="prevBtn" aria-label="Anterior">‹</button>
+        <button class="slider-btn next" id="nextBtn" aria-label="Siguiente">›</button>
+        <div class="dots" id="dots"></div>
+      </div>
+    </section>
+
+    <!-- ===== POR QUÉ ELEGIRNOS ===== -->
+    <section class="section section-alt">
+      <div class="container">
+        <h2 class="section-title reveal">¿Por qué El Trigal?</h2>
+        <div class="features">
+          <article class="feature reveal">
+            <span>🌾</span>
+            <h3>Masa madre</h3>
+            <p>Fermentación lenta de 24 horas para un pan más sabroso y digestivo.</p>
+          </article>
+          <article class="feature reveal">
+            <span>🔥</span>
+            <h3>Horno de leña</h3>
+            <p>Nuestro pan rústico se hornea en horno de leña tradicional.</p>
+          </article>
+          <article class="feature reveal">
+            <span>🚲</span>
+            <h3>Delivery</h3>
+            <p>Llevamos tu pedido caliente a domicilio en el norte de Guayaquil.</p>
+          </article>
+        </div>
+
+        <!-- Contadores animados -->
+        <div class="counters">
+          <div class="counter reveal"><strong data-target="25">0</strong><span>años horneando</span></div>
+          <div class="counter reveal"><strong data-target="40">0</strong><span>variedades de pan</span></div>
+          <div class="counter reveal"><strong data-target="1200">0</strong><span>clientes felices al día</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CTA ===== -->
+    <section class="section container cta reveal">
+      <h2>¿Antojo de algo dulce?</h2>
+      <p>Haz tu pedido hoy y recógelo calientito mañana por la mañana.</p>
+      <a href="contacto.html" class="btn">Hacer pedido</a>
+    </section>
+  </main>
+
+  <!-- ===== PIE DE PÁGINA ===== -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <a href="index.html" class="logo">🥖 El <span>Trigal</span></a>
+        <p>Pan artesanal hecho con amor desde 1998.</p>
+      </div>
+      <div>
+        <h4>Horario</h4>
+        <p>Lun – Sáb: 6:00 – 20:00<br>Dom: 7:00 – 13:00</p>
+      </div>
+      <div>
+        <h4>Visítanos</h4>
+        <p>Av. 9 de Octubre y Boyacá<br>Guayaquil, Ecuador</p>
+      </div>
+    </div>
+    <p class="copy">© <span id="year"></span> Panadería El Trigal · Proyecto DAW</p>
+  </footer>
+
+  <button class="to-top" id="toTop" aria-label="Volver arriba">↑</button>
+  <script src="js/main.js"></script>
+</body>
+</html>

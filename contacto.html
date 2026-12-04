@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Panadería El Trigal | Contacto</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;800&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="header">
+    <nav class="nav container">
+      <a href="index.html" class="logo">🥖 El <span>Trigal</span></a>
+      <button class="nav-toggle" id="navToggle" aria-label="Abrir menú" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="productos.html">Productos</a></li>
+        <li><a href="nosotros.html">Nosotros</a></li>
+        <li><a href="contacto.html" class="active">Contacto</a></li>
+        <li><button class="theme-btn" id="themeBtn" aria-label="Cambiar tema">🌙</button></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-banner">
+      <h1>Contáctanos</h1>
+      <p>¿Un pedido especial o una pregunta? Escríbenos.</p>
+    </section>
+
+    <section class="section container contact">
+      <aside class="contact-info reveal">
+        <h2>Información</h2>
+        <p>📍 Av. 9 de Octubre y Boyacá, Guayaquil</p>
+        <p>📞 (04) 123-4567</p>
+        <p>✉️ hola@eltrigal.ec</p>
+        <p>🕕 Lun – Sáb: 6:00 – 20:00<br>Dom: 7:00 – 13:00</p>
+      </aside>
+
+      <!-- Formulario con validación en el cliente -->
+      <form class="form reveal" id="contactForm" novalidate>
+        <h2>Envíanos un mensaje</h2>
+        <div class="field">
+          <label for="nombre">Nombre completo *</label>
+          <input type="text" id="nombre" name="nombre" placeholder="Ej: María Pérez">
+          <small class="error"></small>
+        </div>
+        <div class="field">
+          <label for="email">Correo electrónico *</label>
+          <input type="email" id="email" name="email" placeholder="tucorreo@ejemplo.com">
+          <small class="error"></small>
+        </div>
+        <div class="field">
+          <label for="telefono">Teléfono (celular) *</label>
+          <input type="tel" id="telefono" name="telefono" placeholder="0991234567">
+          <small class="error"></small>
+        </div>
+        <div class="field">
+          <label for="motivo">Motivo *</label>
+          <select id="motivo" name="motivo">
+            <option value="">-- Selecciona --</option>
+            <option value="pedido">Pedido</option>
+            <option value="evento">Torta para evento</option>
+            <option value="sugerencia">Sugerencia</option>
+            <option value="otro">Otro</option>
+          </select>
+          <small class="error"></small>
+        </div>
+        <div class="field">
+          <label for="mensaje">Mensaje * <span class="char-count" id="charCount">0/300</span></label>
+          <textarea id="mensaje" name="mensaje" rows="5" maxlength="300" placeholder="Cuéntanos qué necesitas..."></textarea>
+          <small class="error"></small>
+        </div>
+        <div class="field check">
+          <input type="checkbox" id="terminos">
+          <label for="terminos">Acepto que me contacten por correo o teléfono</label>
+          <small class="error"></small>
+        </div>
+        <button type="submit" class="btn btn-full">Enviar mensaje</button>
+        <p class="form-success" id="formSuccess" hidden>✅ ¡Gracias! Te responderemos pronto.</p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div><a href="index.html" class="logo">🥖 El <span>Trigal</span></a><p>Pan artesanal hecho con amor desde 1998.</p></div>
+      <div><h4>Horario</h4><p>Lun – Sáb: 6:00 – 20:00<br>Dom: 7:00 – 13:00</p></div>
+      <div><h4>Visítanos</h4><p>Av. 9 de Octubre y Boyacá<br>Guayaquil, Ecuador</p></div>
+    </div>
+    <p class="copy">© <span id="year"></span> Panadería El Trigal · Proyecto DAW</p>
+  </footer>
+
+  <button class="to-top" id="toTop" aria-label="Volver arriba">↑</button>
+  <script src="js/main.js"></script>
+</body>
+</html>

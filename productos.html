@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Panadería El Trigal | Productos</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;800&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="header">
+    <nav class="nav container">
+      <a href="index.html" class="logo">🥖 El <span>Trigal</span></a>
+      <button class="nav-toggle" id="navToggle" aria-label="Abrir menú" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="productos.html" class="active">Productos</a></li>
+        <li><a href="nosotros.html">Nosotros</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+        <li><button class="theme-btn" id="themeBtn" aria-label="Cambiar tema">🌙</button></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-banner">
+      <h1>Nuestros productos</h1>
+      <p>Todo horneado hoy. Filtra por categoría o busca tu favorito.</p>
+    </section>
+
+    <section class="section container">
+      <!-- Filtros y buscador (interactivo con JS) -->
+      <div class="toolbar">
+        <div class="filters" id="filters">
+          <button class="filter active" data-cat="todos">Todos</button>
+          <button class="filter" data-cat="panes">Panes</button>
+          <button class="filter" data-cat="dulces">Dulces</button>
+          <button class="filter" data-cat="tortas">Tortas</button>
+        </div>
+        <input type="search" id="search" class="search" placeholder="🔍 Buscar producto...">
+      </div>
+
+      <div class="products" id="products">
+        <article class="product" data-cat="panes">
+          <div class="product-img" style="--bg:#f3d9a4">🥖</div>
+          <h3>Baguette francesa</h3><p>Corteza crujiente y miga alveolada.</p>
+          <div class="product-foot"><strong>$1.00</strong><button class="add-btn">Agregar</button></div>
+        </article>
+        <article class="product" data-cat="panes">
+          <div class="product-img" style="--bg:#e8c48f">🍞</div>
+          <h3>Pan de molde integral</h3><p>Con avena y semillas de girasol.</p>
+          <div class="product-foot"><strong>$2.50</strong><button class="add-btn">Agregar</button></div>
+        </article>
+        <article class="product" data-cat="panes">
+          <div class="product-img" style="--bg:#f5e1b8">🧀</div>
+          <h3>Pan de yuca</h3><p>Receta costeña con queso fresco.</p>
+          <div class="product-foot"><strong>$0.40</strong><button class="add-btn">Agregar</button></div>
+        </article>
+        <article class="product" data-cat="panes">
+          <div class="product-img" style="--bg:#d9b382">🥨</div>
+          <h3>Pretzel salado</h3><p>Masa alemana con sal en escamas.</p>
+          <div class="product-foot"><strong>$1.20</strong><button class="add-btn">Agregar</button></div>
+        </article>
+        <article class="product" data-cat="dulces">
+          <div class="product-img" style="--bg:#fbd3a5">🥐</div>
+          <h3>Croissant</h3><p>De mantequilla, 27 capas de hojaldre.</p>
+          <div class="product-foot"><strong>$1.25</strong><button class="add-btn">Agregar</button></div>
+        </article>
+        <article class="product" data-cat="dulces">
+          <div class="product-img" style="--bg:#f8c8c8">🍩</div>
+          <h3>Dona glaseada</h3><p>Esponjosa, con glaseado de vainilla.</p>
+          <div class="product-foot"><strong>$0.90</strong><button class="add-btn">Agregar</button></div>
+        </article>
+        <article class="product" data-cat="dulces">
+          <div class="product-img" style="--bg:#e9d1f0">🧁</div>
+          <h3>Cupcake de mora</h3><p>Con crema de mora andina.</p>
+          <div class="product-foot"><strong>$1.75</strong><button class="add-btn">Agregar</button></div>
+        </article>
+        <article class="product" data-cat="dulces">
+          <div class="product-img" style="--bg:#d7b49e">🍪</div>
+          <h3>Galletas con chips</h3><p>Paquete de 6, chocolate ecuatoriano.</p>
+          <div class="product-foot"><strong>$2.00</strong><button class="add-btn">Agregar</button></div>
+        </article>
+        <article class="product" data-cat="tortas">
+          <div class="product-img" style="--bg:#ffd6e0">🎂</div>
+          <h3>Torta tres leches</h3><p>Para 12 personas, con merengue.</p>
+          <div class="product-foot"><strong>$18.00</strong><button class="add-btn">Agregar</button></div>
+        </article>
+        <article class="product" data-cat="tortas">
+          <div class="product-img" style="--bg:#c9a27e">🍰</div>
+          <h3>Cheesecake de maracuyá</h3><p>Base de galleta y coulis de maracuyá.</p>
+          <div class="product-foot"><strong>$22.00</strong><button class="add-btn">Agregar</button></div>
+        </article>
+      </div>
+      <p class="no-results" id="noResults" hidden>No encontramos ese producto 😢</p>
+    </section>
+
+    <!-- Acordeón de preguntas frecuentes -->
+    <section class="section section-alt">
+      <div class="container narrow">
+        <h2 class="section-title">Preguntas frecuentes</h2>
+        <div class="accordion" id="accordion">
+          <div class="acc-item">
+            <button class="acc-header">¿Hacen pedidos para eventos? <span>+</span></button>
+            <div class="acc-body"><p>Sí. Tortas y bocaditos para cumpleaños, bodas y reuniones. Pide con 48 horas de anticipación.</p></div>
+          </div>
+          <div class="acc-item">
+            <button class="acc-header">¿Tienen opciones sin gluten? <span>+</span></button>
+            <div class="acc-body"><p>Tenemos pan de yuca y galletas de almendra elaborados en un área separada.</p></div>
+          </div>
+          <div class="acc-item">
+            <button class="acc-header">¿Cuánto cuesta el delivery? <span>+</span></button>
+            <div class="acc-body"><p>Es gratis en compras mayores a $10 dentro del norte de Guayaquil; si no, $1.50.</p></div>
+          </div>
+          <div class="acc-item">
+            <button class="acc-header">¿Qué formas de pago aceptan? <span>+</span></button>
+            <div class="acc-body"><p>Efectivo, transferencia y tarjeta de débito o crédito.</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Carrito flotante -->
+  <div class="cart" id="cart">🛒 <span id="cartCount">0</span> · $<span id="cartTotal">0.00</span></div>
+  <div class="toast" id="toast"></div>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div><a href="index.html" class="logo">🥖 El <span>Trigal</span></a><p>Pan artesanal hecho con amor desde 1998.</p></div>
+      <div><h4>Horario</h4><p>Lun – Sáb: 6:00 – 20:00<br>Dom: 7:00 – 13:00</p></div>
+      <div><h4>Visítanos</h4><p>Av. 9 de Octubre y Boyacá<br>Guayaquil, Ecuador</p></div>
+    </div>
+    <p class="copy">© <span id="year"></span> Panadería El Trigal · Proyecto DAW</p>
+  </footer>
+
+  <button class="to-top" id="toTop" aria-label="Volver arriba">↑</button>
+  <script src="js/main.js"></script>
+</body>
+</html>

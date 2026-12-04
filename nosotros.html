@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Panadería El Trigal | Nosotros</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;800&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="header">
+    <nav class="nav container">
+      <a href="index.html" class="logo">🥖 El <span>Trigal</span></a>
+      <button class="nav-toggle" id="navToggle" aria-label="Abrir menú" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="productos.html">Productos</a></li>
+        <li><a href="nosotros.html" class="active">Nosotros</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+        <li><button class="theme-btn" id="themeBtn" aria-label="Cambiar tema">🌙</button></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-banner">
+      <h1>Nuestra historia</h1>
+      <p>Tres generaciones dedicadas al arte del buen pan.</p>
+    </section>
+
+    <section class="section container about">
+      <article class="about-text reveal">
+        <h2>Todo empezó con un horno de leña</h2>
+        <p>En 1998, la abuela Rosa abrió un pequeño local en el centro de Guayaquil con un solo horno de leña y la receta de pan de yuca de su familia. Los vecinos hacían fila desde las 6 de la mañana.</p>
+        <p>Hoy, sus nietos mantienen la misma filosofía: ingredientes frescos, fermentaciones lentas y cero conservantes. Cambiamos el local, pero no la receta.</p>
+      </article>
+      <div class="about-img reveal">👩‍🍳</div>
+    </section>
+
+    <!-- Línea de tiempo -->
+    <section class="section section-alt">
+      <div class="container narrow">
+        <h2 class="section-title">Nuestro camino</h2>
+        <ul class="timeline">
+          <li class="reveal"><strong>1998</strong><p>Abrimos el primer local con un horno de leña.</p></li>
+          <li class="reveal"><strong>2008</strong><p>Incorporamos pastelería y tortas por encargo.</p></li>
+          <li class="reveal"><strong>2018</strong><p>Empezamos a trabajar con masa madre propia.</p></li>
+          <li class="reveal"><strong>2024</strong><p>Lanzamos el servicio de delivery en el norte de la ciudad.</p></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Galería con lightbox -->
+    <section class="section container">
+      <h2 class="section-title">Galería</h2>
+      <div class="gallery" id="gallery">
+        <figure class="g-item" data-caption="Nuestro horno de leña" style="--bg:linear-gradient(135deg,#ff9966,#ff5e62)">🔥</figure>
+        <figure class="g-item" data-caption="Baguettes recién salidas" style="--bg:linear-gradient(135deg,#f6d365,#fda085)">🥖</figure>
+        <figure class="g-item" data-caption="Croissants del día" style="--bg:linear-gradient(135deg,#fbc2eb,#a6c1ee)">🥐</figure>
+        <figure class="g-item" data-caption="Tortas para eventos" style="--bg:linear-gradient(135deg,#ffecd2,#fcb69f)">🎂</figure>
+        <figure class="g-item" data-caption="Amasando a mano" style="--bg:linear-gradient(135deg,#d4a373,#e9c46a)">🙌</figure>
+        <figure class="g-item" data-caption="Café para acompañar" style="--bg:linear-gradient(135deg,#a1887f,#d7ccc8)">☕</figure>
+      </div>
+    </section>
+
+    <!-- Equipo -->
+    <section class="section section-alt">
+      <div class="container">
+        <h2 class="section-title">Nuestro equipo</h2>
+        <div class="features">
+          <article class="feature reveal"><span>👵</span><h3>Rosa</h3><p>Fundadora y guardiana de las recetas.</p></article>
+          <article class="feature reveal"><span>👨‍🍳</span><h3>Andrés</h3><p>Maestro panadero y experto en masa madre.</p></article>
+          <article class="feature reveal"><span>👩‍🍳</span><h3>Valeria</h3><p>Pastelera y creadora de nuestras tortas.</p></article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox" hidden>
+    <button class="lb-close" id="lbClose" aria-label="Cerrar">×</button>
+    <div class="lb-content"><div class="lb-emoji" id="lbEmoji"></div><p id="lbCaption"></p></div>
+  </div>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div><a href="index.html" class="logo">🥖 El <span>Trigal</span></a><p>Pan artesanal hecho con amor desde 1998.</p></div>
+      <div><h4>Horario</h4><p>Lun – Sáb: 6:00 – 20:00<br>Dom: 7:00 – 13:00</p></div>
+      <div><h4>Visítanos</h4><p>Av. 9 de Octubre y Boyacá<br>Guayaquil, Ecuador</p></div>
+    </div>
+    <p class="copy">© <span id="year"></span> Panadería El Trigal · Proyecto DAW</p>
+  </footer>
+
+  <button class="to-top" id="toTop" aria-label="Volver arriba">↑</button>
+  <script src="js/main.js"></script>
+</body>
+</html>
